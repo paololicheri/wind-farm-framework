@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+South fork wind farm;12;12x 2020ATB_NREL_Reference_12MW_214;144,000;702,983;594,494;47,128;71384,644;205878,478;420032,411;517298,303;421233,133;3000350,447;920,689;2340,000;3651,971;525883864,224;86,443

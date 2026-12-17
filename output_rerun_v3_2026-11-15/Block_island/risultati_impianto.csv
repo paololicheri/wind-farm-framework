@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+Block island;5;5x 2016CACost_NREL_Reference_6MW_155;30,000;143,260;121,151;46,100;31462,725;92546,727;186934,901;221173,059;225776,590;1448332,050;831,923;1635,000;2762,953;82888597,029;73,489

@@ -1,0 +1,173 @@
+{
+    "user_inputs": {
+        "project_name_input": "Sterling phase",
+        "wind_file_selected": "Sterling_wind.lib",
+        "site_roughness_z0": 0.03,
+        "turbine_environment": "onshore",
+        "turbine_yaml_selected": "2017COE_Market_Average_2.3MW_113.yaml",
+        "water_depth_m": 0.0,
+        "distance_to_shore_km": 0.0,
+        "site_elevation_m": 1222.0,
+        "layout_source": "USWTDB"
+    },
+    "layout": {
+        "project_name": "Sterling phase",
+        "n_turbines": 13,
+        "epsg_utm": "32613",
+        "coordinates_lat_lon": [
+            [
+                33.344757,
+                -103.258034
+            ],
+            [
+                33.359207,
+                -103.300522
+            ],
+            [
+                33.358902,
+                -103.307693
+            ],
+            [
+                33.378635,
+                -103.258507
+            ],
+            [
+                33.359158,
+                -103.289406
+            ],
+            [
+                33.377609,
+                -103.251701
+            ],
+            [
+                33.356575,
+                -103.281242
+            ],
+            [
+                33.363995,
+                -103.251686
+            ],
+            [
+                33.35553,
+                -103.271767
+            ],
+            [
+                33.344849,
+                -103.264061
+            ],
+            [
+                33.361767,
+                -103.315414
+            ],
+            [
+                33.368275,
+                -103.264549
+            ],
+            [
+                33.36784,
+                -103.257584
+            ]
+        ],
+        "turbine_group_of_each_position": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ]
+    },
+    "turbine_specs": {
+        "rating_kw": 2300.0,
+        "rotor_diameter_m": 113.0,
+        "hub_height_m": 86.0,
+        "rated_wind_speed_m_s": 9.75,
+        "rated_rpm": 13.521127908691994,
+        "iec_class": 2,
+        "environment": "onshore",
+        "total_capacity_kw": 29900.0,
+        "reference_wind_height_m": 86.0,
+        "air_density_kg_m3": 1.0784039766564344
+    },
+    "turbine_groups": [
+        {
+            "group": 1,
+            "uswtdb_model": "GE Wind GE2.3-116",
+            "uswtdb_rating_kw": 2300.0,
+            "uswtdb_rotor_diameter_m": 116.0,
+            "uswtdb_hub_height_m": 80.0,
+            "n_turbines": 13,
+            "turbine_indices_T": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+            ],
+            "turbine_yaml_selected": "2017COE_Market_Average_2.3MW_113.yaml",
+            "rating_kw": 2300.0,
+            "rotor_diameter_m": 113.0,
+            "hub_height_m": 86.0,
+            "rated_wind_speed_m_s": 9.75,
+            "rated_rpm": 13.521127908691994,
+            "iec_class": 2,
+            "iec_class_source": "GASP (estremi = 3, fatica con scia = 2C)",
+            "mean_wind_speed_hub_m_s": 7.366280838453853,
+            "masses_kg": {
+                "blade_mass_kg": 11997.510090965228,
+                "hub_system_mass_kg": 37083.08427543153,
+                "rotor_mass_kg": 73075.61454832723,
+                "nacelle_mass_kg": 92195.52517403386,
+                "tower_mass_kg": 166275.6556680248,
+                "turbine_mass_kg": 331546.7953903859
+            },
+            "tcc_usd_per_kw": 953.9793663923882,
+            "ct_source": "actuator_disk_x1.39",
+            "ct_max_used": 0.645941221404116
+        }
+    ],
+    "energy_floris": {
+        "aep_gross_gwh": 110.39475241826837,
+        "aep_net_gwh": 93.35780933806944,
+        "capacity_factor_net_pct": 35.64309087295148,
+        "p50_loss_waterfall": {
+            "electrical_loss": 0.025,
+            "eia923_parasitic_loss": 0.02,
+            "yaw_tracking_lag": 0.035,
+            "operational_availability": 0.045,
+            "curtailment": 0.025,
+            "aerodynamic_degradation": 0.015,
+            "total_loss_multiplier": 0.8456725278421874
+        }
+    },
+    "mass_cost_wisdem": {
+        "masses_kg": {
+            "blade_mass_kg": 11997.510090965228,
+            "hub_system_mass_kg": 37083.08427543153,
+            "rotor_mass_kg": 73075.61454832723,
+            "nacelle_mass_kg": 92195.52517403386,
+            "tower_mass_kg": 166275.6556680248,
+            "turbine_mass_kg": 331546.7953903859
+        },
+        "tcc_usd_per_kw": 953.9793663923882,
+        "bos_usd_per_kw": 1040.3590466131677,
+        "capex_all_in_usd_per_kw": 2153.8854860460006,
+        "total_plant_cost_usd": 64401176.03277542,
+        "lcoe_usd_per_mwh": 58.61080589751072
+    }
+}

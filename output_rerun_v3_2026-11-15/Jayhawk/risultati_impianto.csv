@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+Jayhawk;70;70x IEA_Reference_3.4MW_130;235,900;1058,856;895,445;43,332;17031,519;51521,992;102616,551;132225,359;273924,927;508766,836;960,371;446,210;1519,107;358357450,753;37,341

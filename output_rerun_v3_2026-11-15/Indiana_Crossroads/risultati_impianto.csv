@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+Indiana Crossroads;71;71x 2020ATB_NREL_Reference_4MW_150;284,000;1109,636;938,389;37,719;24356,964;72459,918;145530,811;179352,547;273924,927;598808,285;1026,561;443,500;1587,665;450896956,220;44,246

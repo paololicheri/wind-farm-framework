@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+Maverick Wind;103;"95x 2019COE_Market_Average_2.6MW_121; 8x 2018COE_Market_Average_2.4MW_116";261,450;1172,983;991,959;43,311;14178,650;43345,856;85881,806;106188,787;182084,679;374155,271;986,100;403,439;1500,703;392358743,658;37,044

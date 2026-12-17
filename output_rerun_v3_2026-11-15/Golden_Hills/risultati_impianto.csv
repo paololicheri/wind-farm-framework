@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+Golden Hills;48;48x 2017COE_Market_Average_2.3MW_113;110,400;338,479;286,242;29,598;11997,510;37083,084;73075,615;92195,525;166275,656;331546,795;953,979;517,143;1588,812;175404830,658;56,416

@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+Meadow Lake VI;61;"49x IEA_Reference_3.4MW_130; 12x 2017COE_Market_Average_2.3MW_113";192,730;756,525;639,773;37,894;16041,223;48681,551;96805,219;124350,637;252748,021;473903,877;959,456;473,788;1547,903;298327301,368;43,263

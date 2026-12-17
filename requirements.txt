@@ -1,0 +1,11 @@
+# Versions used and tested for the thesis (Python 3.13.9, Windows 11)
+floris==4.7
+wisdem==4.0.5
+openmdao==3.42.0
+numpy==2.4.2
+pandas==3.0.1
+scipy==1.17.0
+matplotlib==3.10.8
+pyproj==3.7.2
+# Optional: only needed to read the GASP IEC-class maps (.tif)
+rasterio==1.5.0

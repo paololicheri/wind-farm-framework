@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+Skookumchuck;38;38x 2023NREL_Bespoke_3.3MW_148;125,400;284,493;240,588;21,901;27978,123;82625,839;166560,208;166571,681;225776,590;558908,479;1220,629;582,549;1947,433;244208061,931;88,391

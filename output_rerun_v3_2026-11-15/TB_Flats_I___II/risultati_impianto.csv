@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+TB Flats I & II;132;"104x BAR_HighSP_5.0MW_134.9; 28x 2017COE_Market_Average_2.3MW_113";584,400;2178,691;1842,459;35,990;20443,227;61134,280;122463,960;151299,563;213155,180;486918,703;804,509;380,340;1279,637;747819872,217;40,021

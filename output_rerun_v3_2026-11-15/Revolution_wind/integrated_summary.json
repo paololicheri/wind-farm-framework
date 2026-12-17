@@ -1,0 +1,267 @@
+{
+    "user_inputs": {
+        "project_name_input": "Revolution wind",
+        "wind_file_selected": "Revolution Wind.lib",
+        "site_roughness_z0": 0.0002,
+        "turbine_environment": "offshore",
+        "turbine_yaml_selected": "2016CACost_NREL_Reference_10MW_205.yaml",
+        "water_depth_m": 45.0,
+        "distance_to_shore_km": 35.0,
+        "site_elevation_m": 0.0,
+        "layout_source": "USWTDB"
+    },
+    "layout": {
+        "project_name": "Revolution wind",
+        "n_turbines": 28,
+        "epsg_utm": "32619",
+        "coordinates_lat_lon": [
+            [
+                41.078888,
+                -70.990776
+            ],
+            [
+                41.131443,
+                -70.839775
+            ],
+            [
+                41.211254,
+                -71.062294
+            ],
+            [
+                41.079208,
+                -70.970001
+            ],
+            [
+                41.115059,
+                -70.838745
+            ],
+            [
+                41.094387,
+                -71.014313
+            ],
+            [
+                41.078594,
+                -71.015015
+            ],
+            [
+                41.114254,
+                -70.882484
+            ],
+            [
+                41.161243,
+                -71.060417
+            ],
+            [
+                41.113266,
+                -70.92691
+            ],
+            [
+                41.114613,
+                -70.860435
+            ],
+            [
+                41.13092,
+                -70.882957
+            ],
+            [
+                41.079807,
+                -70.947639
+            ],
+            [
+                41.210861,
+                -71.084061
+            ],
+            [
+                41.113892,
+                -70.904533
+            ],
+            [
+                41.162273,
+                -71.0159
+            ],
+            [
+                41.096096,
+                -70.970169
+            ],
+            [
+                41.144966,
+                -71.037834
+            ],
+            [
+                41.11174,
+                -70.99279
+            ],
+            [
+                41.162411,
+                -70.994232
+            ],
+            [
+                41.226555,
+                -71.128983
+            ],
+            [
+                41.227932,
+                -71.062508
+            ],
+            [
+                41.161636,
+                -71.038353
+            ],
+            [
+                41.130558,
+                -70.905014
+            ],
+            [
+                41.131287,
+                -70.860909
+            ],
+            [
+                41.09668,
+                -70.992294
+            ],
+            [
+                41.227535,
+                -71.084587
+            ],
+            [
+                41.096535,
+                -70.948524
+            ]
+        ],
+        "turbine_group_of_each_position": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ]
+    },
+    "turbine_specs": {
+        "rating_kw": 10000.0,
+        "rotor_diameter_m": 205.0,
+        "hub_height_m": 125.0,
+        "rated_wind_speed_m_s": 12.0,
+        "rated_rpm": 8.384748221426682,
+        "iec_class": 1,
+        "environment": "offshore",
+        "total_capacity_kw": 280000.0,
+        "reference_wind_height_m": 125.0,
+        "air_density_kg_m3": 1.2103672226836615
+    },
+    "turbine_groups": [
+        {
+            "group": 1,
+            "uswtdb_model": "Siemens Gamesa Renewable Energy SG-11.0-200-DD",
+            "uswtdb_rating_kw": 11000.0,
+            "uswtdb_rotor_diameter_m": 200.0,
+            "uswtdb_hub_height_m": 133.0,
+            "n_turbines": 28,
+            "turbine_indices_T": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28
+            ],
+            "turbine_yaml_selected": "2016CACost_NREL_Reference_10MW_205.yaml",
+            "rating_kw": 10000.0,
+            "rotor_diameter_m": 205.0,
+            "hub_height_m": 125.0,
+            "rated_wind_speed_m_s": 12.0,
+            "rated_rpm": 8.384748221426682,
+            "iec_class": 1,
+            "iec_class_source": "GASP (estremi = 1, fatica con scia = 1C)",
+            "mean_wind_speed_hub_m_s": 9.573601862856705,
+            "masses_kg": {
+                "blade_mass_kg": 64004.22193045198,
+                "hub_system_mass_kg": 184956.24033217377,
+                "rotor_mass_kg": 376968.9061235297,
+                "nacelle_mass_kg": 443526.8899687424,
+                "tower_mass_kg": 355002.8164737146,
+                "turbine_mass_kg": 2682094.8625659863,
+                "substructure_mass_kg": 1506596.2499999998,
+                "substructure_type": "Monopile"
+            },
+            "tcc_usd_per_kw": 957.2983123327642,
+            "ct_source": "actuator_disk_x1.39",
+            "ct_max_used": 0.7507716760789458
+        }
+    ],
+    "energy_floris": {
+        "aep_gross_gwh": 1419.686684253074,
+        "aep_net_gwh": 1200.5900270161903,
+        "capacity_factor_net_pct": 48.94773430431304,
+        "p50_loss_waterfall": {
+            "electrical_loss": 0.025,
+            "eia923_parasitic_loss": 0.02,
+            "yaw_tracking_lag": 0.035,
+            "operational_availability": 0.045,
+            "curtailment": 0.025,
+            "aerodynamic_degradation": 0.015,
+            "total_loss_multiplier": 0.8456725278421874
+        }
+    },
+    "mass_cost_wisdem": {
+        "masses_kg": {
+            "blade_mass_kg": 64004.22193045198,
+            "hub_system_mass_kg": 184956.2403321738,
+            "rotor_mass_kg": 376968.9061235297,
+            "nacelle_mass_kg": 443526.8899687423,
+            "tower_mass_kg": 355002.8164737146,
+            "turbine_mass_kg": 2682094.8625659863,
+            "substructure_mass_kg": 1506596.2499999998,
+            "substructure_type": "Monopile"
+        },
+        "tcc_usd_per_kw": 957.2983123327642,
+        "bos_usd_per_kw": 2265.0,
+        "capex_all_in_usd_per_kw": 3608.9741098126956,
+        "total_plant_cost_usd": 1010512750.7475548,
+        "lcoe_usd_per_mwh": 82.55162854954997
+    }
+}

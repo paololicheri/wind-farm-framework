@@ -1,0 +1,281 @@
+{
+    "user_inputs": {
+        "project_name_input": "San roman",
+        "wind_file_selected": "San Roman.lib",
+        "site_roughness_z0": 0.2,
+        "turbine_environment": "onshore",
+        "turbine_yaml_selected": "2019COE_Market_Average_2.6MW_121.yaml",
+        "water_depth_m": 0.0,
+        "distance_to_shore_km": 0.0,
+        "site_elevation_m": 4.0,
+        "layout_source": "USWTDB"
+    },
+    "layout": {
+        "project_name": "San roman",
+        "n_turbines": 31,
+        "epsg_utm": "32614",
+        "coordinates_lat_lon": [
+            [
+                26.105537,
+                -97.391792
+            ],
+            [
+                26.1129,
+                -97.364899
+            ],
+            [
+                26.092829,
+                -97.393951
+            ],
+            [
+                26.112633,
+                -97.382149
+            ],
+            [
+                26.113657,
+                -97.373055
+            ],
+            [
+                26.111774,
+                -97.375328
+            ],
+            [
+                26.115326,
+                -97.370438
+            ],
+            [
+                26.113384,
+                -97.361794
+            ],
+            [
+                26.114038,
+                -97.358604
+            ],
+            [
+                26.110981,
+                -97.332619
+            ],
+            [
+                26.118496,
+                -97.346825
+            ],
+            [
+                26.119848,
+                -97.333183
+            ],
+            [
+                26.098719,
+                -97.38089
+            ],
+            [
+                26.093988,
+                -97.390984
+            ],
+            [
+                26.106813,
+                -97.341042
+            ],
+            [
+                26.108015,
+                -97.33857
+            ],
+            [
+                26.128963,
+                -97.370972
+            ],
+            [
+                26.109426,
+                -97.335938
+            ],
+            [
+                26.11525,
+                -97.355583
+            ],
+            [
+                26.09721,
+                -97.385315
+            ],
+            [
+                26.118866,
+                -97.343102
+            ],
+            [
+                26.117874,
+                -97.378639
+            ],
+            [
+                26.09516,
+                -97.388336
+            ],
+            [
+                26.116201,
+                -97.352631
+            ],
+            [
+                26.107283,
+                -97.389435
+            ],
+            [
+                26.125977,
+                -97.377594
+            ],
+            [
+                26.116493,
+                -97.381317
+            ],
+            [
+                26.127438,
+                -97.374161
+            ],
+            [
+                26.110867,
+                -97.38456
+            ],
+            [
+                26.103605,
+                -97.394005
+            ],
+            [
+                26.109087,
+                -97.387016
+            ]
+        ],
+        "turbine_group_of_each_position": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ]
+    },
+    "turbine_specs": {
+        "rating_kw": 2550.0,
+        "rotor_diameter_m": 121.2,
+        "hub_height_m": 90.1,
+        "rated_wind_speed_m_s": 9.75,
+        "rated_rpm": 12.60633212609072,
+        "iec_class": 2,
+        "environment": "onshore",
+        "total_capacity_kw": 79050.0,
+        "reference_wind_height_m": 90.09999999999997,
+        "air_density_kg_m3": 1.2139719350383995
+    },
+    "turbine_groups": [
+        {
+            "group": 1,
+            "uswtdb_model": "Nordex AW125/3000",
+            "uswtdb_rating_kw": 3000.0,
+            "uswtdb_rotor_diameter_m": 125.0,
+            "uswtdb_hub_height_m": 87.5,
+            "n_turbines": 31,
+            "turbine_indices_T": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31
+            ],
+            "turbine_yaml_selected": "2019COE_Market_Average_2.6MW_121.yaml",
+            "rating_kw": 2550.0,
+            "rotor_diameter_m": 121.2,
+            "hub_height_m": 90.1,
+            "rated_wind_speed_m_s": 9.75,
+            "rated_rpm": 12.60633212609072,
+            "iec_class": 2,
+            "iec_class_source": "GASP (estremi = 3, fatica con scia = 2C)",
+            "mean_wind_speed_hub_m_s": 6.841776245834072,
+            "masses_kg": {
+                "blade_mass_kg": 14293.927162940212,
+                "hub_system_mass_kg": 43676.7294080839,
+                "rotor_mass_kg": 86558.51089690454,
+                "nacelle_mass_kg": 106917.51615240544,
+                "tower_mass_kg": 182747.62068669742,
+                "turbine_mass_kg": 376223.6477360074
+            },
+            "tcc_usd_per_kw": 987.7265483074159,
+            "ct_source": "actuator_disk_x1.39",
+            "ct_max_used": 0.6480120007875474
+        }
+    ],
+    "energy_floris": {
+        "aep_gross_gwh": 269.84772747431856,
+        "aep_net_gwh": 228.20280982567667,
+        "capacity_factor_net_pct": 32.95452127369774,
+        "p50_loss_waterfall": {
+            "electrical_loss": 0.025,
+            "eia923_parasitic_loss": 0.02,
+            "yaw_tracking_lag": 0.035,
+            "operational_availability": 0.045,
+            "curtailment": 0.025,
+            "aerodynamic_degradation": 0.015,
+            "total_loss_multiplier": 0.8456725278421874
+        }
+    },
+    "mass_cost_wisdem": {
+        "masses_kg": {
+            "blade_mass_kg": 14293.927162940212,
+            "hub_system_mass_kg": 43676.7294080839,
+            "rotor_mass_kg": 86558.51089690454,
+            "nacelle_mass_kg": 106917.51615240544,
+            "tower_mass_kg": 182747.62068669742,
+            "turbine_mass_kg": 376223.6477360074
+        },
+        "tcc_usd_per_kw": 987.7265483074159,
+        "bos_usd_per_kw": 654.8307136415822,
+        "capex_all_in_usd_per_kw": 1773.9618429049178,
+        "total_plant_cost_usd": 140231683.68163374,
+        "lcoe_usd_per_mwh": 54.838104091994985
+    }
+}

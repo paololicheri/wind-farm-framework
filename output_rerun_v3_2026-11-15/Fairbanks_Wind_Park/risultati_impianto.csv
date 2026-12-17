@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+Fairbanks Wind Park;20;20x 2023NREL_Bespoke_3.3MW_148;66,000;239,991;202,954;35,103;23553,167;70165,481;140824,981;164247,937;225776,590;530849,508;1126,202;779,520;2058,180;135839848,011;57,489

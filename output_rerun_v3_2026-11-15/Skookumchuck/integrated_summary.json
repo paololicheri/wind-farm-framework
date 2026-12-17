@@ -1,0 +1,323 @@
+{
+    "user_inputs": {
+        "project_name_input": "Skookumchuck",
+        "wind_file_selected": "Skookumchuck.lib",
+        "site_roughness_z0": 2.1,
+        "turbine_environment": "onshore",
+        "turbine_yaml_selected": "2023NREL_Bespoke_3.3MW_148.yaml",
+        "water_depth_m": 0.0,
+        "distance_to_shore_km": 0.0,
+        "site_elevation_m": 745.0,
+        "layout_source": "USWTDB"
+    },
+    "layout": {
+        "project_name": "Skookumchuck",
+        "n_turbines": 38,
+        "epsg_utm": "32610",
+        "coordinates_lat_lon": [
+            [
+                46.685093,
+                -122.499489
+            ],
+            [
+                46.751923,
+                -122.667145
+            ],
+            [
+                46.713074,
+                -122.593384
+            ],
+            [
+                46.725075,
+                -122.620186
+            ],
+            [
+                46.723286,
+                -122.611687
+            ],
+            [
+                46.704403,
+                -122.570389
+            ],
+            [
+                46.725334,
+                -122.614883
+            ],
+            [
+                46.691433,
+                -122.517487
+            ],
+            [
+                46.730225,
+                -122.626282
+            ],
+            [
+                46.704296,
+                -122.582382
+            ],
+            [
+                46.696064,
+                -122.521782
+            ],
+            [
+                46.732895,
+                -122.628983
+            ],
+            [
+                46.704243,
+                -122.559288
+            ],
+            [
+                46.702576,
+                -122.573883
+            ],
+            [
+                46.748943,
+                -122.657883
+            ],
+            [
+                46.734974,
+                -122.631584
+            ],
+            [
+                46.697723,
+                -122.543884
+            ],
+            [
+                46.687485,
+                -122.507385
+            ],
+            [
+                46.713573,
+                -122.599983
+            ],
+            [
+                46.747486,
+                -122.652885
+            ],
+            [
+                46.737484,
+                -122.635384
+            ],
+            [
+                46.751606,
+                -122.661018
+            ],
+            [
+                46.689865,
+                -122.513489
+            ],
+            [
+                46.695393,
+                -122.530388
+            ],
+            [
+                46.718765,
+                -122.602585
+            ],
+            [
+                46.695404,
+                -122.535683
+            ],
+            [
+                46.728153,
+                -122.622887
+            ],
+            [
+                46.710785,
+                -122.584785
+            ],
+            [
+                46.754021,
+                -122.669838
+            ],
+            [
+                46.712406,
+                -122.589287
+            ],
+            [
+                46.702156,
+                -122.579384
+            ],
+            [
+                46.740673,
+                -122.637383
+            ],
+            [
+                46.685745,
+                -122.503983
+            ],
+            [
+                46.722004,
+                -122.606384
+            ],
+            [
+                46.706623,
+                -122.562485
+            ],
+            [
+                46.698166,
+                -122.547882
+            ],
+            [
+                46.701305,
+                -122.551788
+            ],
+            [
+                46.696766,
+                -122.540085
+            ]
+        ],
+        "turbine_group_of_each_position": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ]
+    },
+    "turbine_specs": {
+        "rating_kw": 3300.0,
+        "rotor_diameter_m": 148.0,
+        "hub_height_m": 100.0,
+        "rated_wind_speed_m_s": 10.75,
+        "rated_rpm": 10.323563876231049,
+        "iec_class": 1,
+        "environment": "onshore",
+        "total_capacity_kw": 125400.0,
+        "reference_wind_height_m": 100.0,
+        "air_density_kg_m3": 1.1286668256218815
+    },
+    "turbine_groups": [
+        {
+            "group": 1,
+            "uswtdb_model": "Vestas V136-3.6",
+            "uswtdb_rating_kw": 3600.0,
+            "uswtdb_rotor_diameter_m": 136.0,
+            "uswtdb_hub_height_m": 82.0,
+            "n_turbines": 38,
+            "turbine_indices_T": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38
+            ],
+            "turbine_yaml_selected": "2023NREL_Bespoke_3.3MW_148.yaml",
+            "rating_kw": 3300.0,
+            "rotor_diameter_m": 148.0,
+            "hub_height_m": 100.0,
+            "rated_wind_speed_m_s": 10.75,
+            "rated_rpm": 10.323563876231049,
+            "iec_class": 1,
+            "iec_class_source": "GASP (estremi = 3, fatica con scia = 1A+)",
+            "mean_wind_speed_hub_m_s": 5.189883064819748,
+            "masses_kg": {
+                "blade_mass_kg": 27978.12282767005,
+                "hub_system_mass_kg": 82625.83913787527,
+                "rotor_mass_kg": 166560.20762088543,
+                "nacelle_mass_kg": 166571.68079116652,
+                "tower_mass_kg": 225776.5904234878,
+                "turbine_mass_kg": 558908.4788355398
+            },
+            "tcc_usd_per_kw": 1220.62933178632,
+            "ct_source": "actuator_disk_x1.39",
+            "ct_max_used": 0.7981735171988873
+        }
+    ],
+    "energy_floris": {
+        "aep_gross_gwh": 284.4929614362863,
+        "aep_net_gwh": 240.58788185113417,
+        "capacity_factor_net_pct": 21.90141154252822,
+        "p50_loss_waterfall": {
+            "electrical_loss": 0.025,
+            "eia923_parasitic_loss": 0.02,
+            "yaw_tracking_lag": 0.035,
+            "operational_availability": 0.045,
+            "curtailment": 0.025,
+            "aerodynamic_degradation": 0.015,
+            "total_loss_multiplier": 0.8456725278421874
+        }
+    },
+    "mass_cost_wisdem": {
+        "masses_kg": {
+            "blade_mass_kg": 27978.122827670046,
+            "hub_system_mass_kg": 82625.83913787527,
+            "rotor_mass_kg": 166560.20762088543,
+            "nacelle_mass_kg": 166571.68079116652,
+            "tower_mass_kg": 225776.59042348783,
+            "turbine_mass_kg": 558908.4788355398
+        },
+        "tcc_usd_per_kw": 1220.62933178632,
+        "bos_usd_per_kw": 582.5491041135467,
+        "capex_all_in_usd_per_kw": 1947.4327107718561,
+        "total_plant_cost_usd": 244208061.93079075,
+        "lcoe_usd_per_mwh": 88.39066981212191
+    }
+}

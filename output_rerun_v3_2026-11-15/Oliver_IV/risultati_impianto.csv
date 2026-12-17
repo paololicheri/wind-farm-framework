@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+Oliver IV;73;"68x 2019COE_Market_Average_2.6MW_121; 5x 2019COE_Market_Average_2.6MW_121";186,150;896,748;758,355;46,506;16844,203;50858,123;101390,732;108268,447;182747,621;392406,800;1058,210;438,451;1616,393;300891600,907;36,345

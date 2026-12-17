@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+San roman;31;31x 2019COE_Market_Average_2.6MW_121;79,050;269,848;228,203;32,955;14293,927;43676,729;86558,511;106917,516;182747,621;376223,648;987,727;654,831;1773,962;140231683,682;54,838

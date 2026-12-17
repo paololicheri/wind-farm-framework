@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+Crossing Trails;25;"20x 2020ATB_NREL_Reference_4MW_150; 5x IEA_Reference_3.4MW_130";96,850;450,165;380,692;44,871;22891,875;68272,333;136947,959;169927,109;273924,927;580799,995;1015,045;676,696;1827,080;176952715,846;41,153

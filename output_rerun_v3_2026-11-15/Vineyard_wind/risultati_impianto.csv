@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+Vineyard wind;61;61x 2019ORCost_NREL_Reference_12MW_222;732,000;3676,214;3108,873;48,483;78359,268;225642,517;460720,321;552488,616;421233,133;3169238,870;979,043;2130,000;3482,128;2548917717,607;81,324

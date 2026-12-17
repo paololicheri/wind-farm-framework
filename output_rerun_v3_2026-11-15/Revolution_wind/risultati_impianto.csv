@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+Revolution wind;28;28x 2016CACost_NREL_Reference_10MW_205;280,000;1419,687;1200,590;48,948;64004,222;184956,240;376968,906;443526,890;355002,816;2682094,863;957,298;2265,000;3608,974;1010512750,748;82,552

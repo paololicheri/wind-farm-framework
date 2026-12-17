@@ -1,0 +1,171 @@
+{
+    "user_inputs": {
+        "project_name_input": "South fork wind farm",
+        "wind_file_selected": "South Fork Wind Farm.lib",
+        "site_roughness_z0": 0.0002,
+        "turbine_environment": "offshore",
+        "turbine_yaml_selected": "2020ATB_NREL_Reference_12MW_214.yaml",
+        "water_depth_m": 45.0,
+        "distance_to_shore_km": 40.0,
+        "site_elevation_m": 0.0,
+        "layout_source": "USWTDB"
+    },
+    "layout": {
+        "project_name": "South fork wind farm",
+        "n_turbines": 12,
+        "epsg_utm": "32619",
+        "coordinates_lat_lon": [
+            [
+                41.076408,
+                -71.145981
+            ],
+            [
+                41.09219,
+                -71.191002
+            ],
+            [
+                41.093472,
+                -71.123398
+            ],
+            [
+                41.109192,
+                -71.169197
+            ],
+            [
+                41.076851,
+                -71.12394
+            ],
+            [
+                41.108925,
+                -71.189865
+            ],
+            [
+                41.093864,
+                -71.102432
+            ],
+            [
+                41.077591,
+                -71.101898
+            ],
+            [
+                41.109493,
+                -71.146896
+            ],
+            [
+                41.109493,
+                -71.125
+            ],
+            [
+                41.092052,
+                -71.167923
+            ],
+            [
+                41.075512,
+                -71.189995
+            ]
+        ],
+        "turbine_group_of_each_position": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ]
+    },
+    "turbine_specs": {
+        "rating_kw": 12000.0,
+        "rotor_diameter_m": 214.0,
+        "hub_height_m": 136.0,
+        "rated_wind_speed_m_s": 11.0,
+        "rated_rpm": 8.032118623329298,
+        "iec_class": 1,
+        "environment": "offshore",
+        "total_capacity_kw": 144000.0,
+        "reference_wind_height_m": 136.0,
+        "air_density_kg_m3": 1.209085970168748
+    },
+    "turbine_groups": [
+        {
+            "group": 1,
+            "uswtdb_model": "Siemens Gamesa Renewable Energy SG11-200",
+            "uswtdb_rating_kw": 11000.0,
+            "uswtdb_rotor_diameter_m": 200.0,
+            "uswtdb_hub_height_m": 140.0,
+            "n_turbines": 12,
+            "turbine_indices_T": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+            ],
+            "turbine_yaml_selected": "2020ATB_NREL_Reference_12MW_214.yaml",
+            "rating_kw": 12000.0,
+            "rotor_diameter_m": 214.0,
+            "hub_height_m": 136.0,
+            "rated_wind_speed_m_s": 11.0,
+            "rated_rpm": 8.032118623329298,
+            "iec_class": 1,
+            "iec_class_source": "GASP (estremi = T, fatica con scia = 1C)",
+            "mean_wind_speed_hub_m_s": 9.770766705780312,
+            "masses_kg": {
+                "blade_mass_kg": 71384.64427158338,
+                "hub_system_mass_kg": 205878.47825439123,
+                "rotor_mass_kg": 420032.41106914135,
+                "nacelle_mass_kg": 517298.3033142517,
+                "tower_mass_kg": 421233.13296512153,
+                "turbine_mass_kg": 3000350.4473485146,
+                "substructure_mass_kg": 1641786.6,
+                "substructure_type": "Monopile"
+            },
+            "tcc_usd_per_kw": 920.6886422607689,
+            "ct_source": "actuator_disk_x1.39",
+            "ct_max_used": 0.677983082500451
+        }
+    ],
+    "energy_floris": {
+        "aep_gross_gwh": 702.9831660810057,
+        "aep_net_gwh": 594.4935510902284,
+        "capacity_factor_net_pct": 47.12816710190167,
+        "p50_loss_waterfall": {
+            "electrical_loss": 0.025,
+            "eia923_parasitic_loss": 0.02,
+            "yaw_tracking_lag": 0.035,
+            "operational_availability": 0.045,
+            "curtailment": 0.025,
+            "aerodynamic_degradation": 0.015,
+            "total_loss_multiplier": 0.8456725278421874
+        }
+    },
+    "mass_cost_wisdem": {
+        "masses_kg": {
+            "blade_mass_kg": 71384.64427158338,
+            "hub_system_mass_kg": 205878.47825439123,
+            "rotor_mass_kg": 420032.4110691414,
+            "nacelle_mass_kg": 517298.30331425165,
+            "tower_mass_kg": 421233.1329651216,
+            "turbine_mass_kg": 3000350.4473485146,
+            "substructure_mass_kg": 1641786.6000000003,
+            "substructure_type": "Monopile"
+        },
+        "tcc_usd_per_kw": 920.6886422607689,
+        "bos_usd_per_kw": 2340.0,
+        "capex_all_in_usd_per_kw": 3651.9712793320614,
+        "total_plant_cost_usd": 525883864.2238168,
+        "lcoe_usd_per_mwh": 86.4429044306494
+    }
+}

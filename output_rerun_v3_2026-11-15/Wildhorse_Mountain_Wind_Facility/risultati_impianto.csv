@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+Wildhorse Mountain Wind Facility;24;24x IEA_Reference_3.4MW_130;80,880;416,821;352,494;49,751;20126,578;60237,453;120617,185;134072,774;273924,927;528614,886;1025,831;694,017;1857,436;150229438,181;37,569

@@ -1,0 +1,215 @@
+{
+    "user_inputs": {
+        "project_name_input": "Fairbanks Wind Park",
+        "wind_file_selected": "Fairbanks Wind Park.lib",
+        "site_roughness_z0": 1.5,
+        "turbine_environment": "onshore",
+        "turbine_yaml_selected": "2023NREL_Bespoke_3.3MW_148.yaml",
+        "water_depth_m": 0.0,
+        "distance_to_shore_km": 0.0,
+        "site_elevation_m": 194.0,
+        "layout_source": "USWTDB"
+    },
+    "layout": {
+        "project_name": "Fairbanks Wind Park",
+        "n_turbines": 20,
+        "epsg_utm": "32616",
+        "coordinates_lat_lon": [
+            [
+                45.720371,
+                -86.633362
+            ],
+            [
+                45.66938,
+                -86.68589
+            ],
+            [
+                45.681549,
+                -86.703896
+            ],
+            [
+                45.703182,
+                -86.630058
+            ],
+            [
+                45.701538,
+                -86.625206
+            ],
+            [
+                45.700802,
+                -86.61702
+            ],
+            [
+                45.686287,
+                -86.639839
+            ],
+            [
+                45.673313,
+                -86.69883
+            ],
+            [
+                45.684254,
+                -86.63356
+            ],
+            [
+                45.67424,
+                -86.690659
+            ],
+            [
+                45.71991,
+                -86.61618
+            ],
+            [
+                45.691025,
+                -86.639503
+            ],
+            [
+                45.732769,
+                -86.609726
+            ],
+            [
+                45.732952,
+                -86.615936
+            ],
+            [
+                45.667191,
+                -86.694992
+            ],
+            [
+                45.71616,
+                -86.633347
+            ],
+            [
+                45.725574,
+                -86.621109
+            ],
+            [
+                45.696701,
+                -86.637985
+            ],
+            [
+                45.682117,
+                -86.639374
+            ],
+            [
+                45.718487,
+                -86.626869
+            ]
+        ],
+        "turbine_group_of_each_position": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ]
+    },
+    "turbine_specs": {
+        "rating_kw": 3300.0,
+        "rotor_diameter_m": 148.0,
+        "hub_height_m": 100.0,
+        "rated_wind_speed_m_s": 10.75,
+        "rated_rpm": 10.323563876231049,
+        "iec_class": 2,
+        "environment": "onshore",
+        "total_capacity_kw": 66000.0,
+        "reference_wind_height_m": 100.0,
+        "air_density_kg_m3": 1.1907967545177758
+    },
+    "turbine_groups": [
+        {
+            "group": 1,
+            "uswtdb_model": "Siemens Gamesa Renewable Energy SG-3.4-132",
+            "uswtdb_rating_kw": 3450.0,
+            "uswtdb_rotor_diameter_m": 132.0,
+            "uswtdb_hub_height_m": 84.0,
+            "n_turbines": 20,
+            "turbine_indices_T": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+            ],
+            "turbine_yaml_selected": "2023NREL_Bespoke_3.3MW_148.yaml",
+            "rating_kw": 3300.0,
+            "rotor_diameter_m": 148.0,
+            "hub_height_m": 100.0,
+            "rated_wind_speed_m_s": 10.75,
+            "rated_rpm": 10.323563876231049,
+            "iec_class": 2,
+            "iec_class_source": "GASP (estremi = 2, fatica con scia = 2A)",
+            "mean_wind_speed_hub_m_s": 6.5824576321683725,
+            "masses_kg": {
+                "blade_mass_kg": 23553.166581162714,
+                "hub_system_mass_kg": 70165.48094456036,
+                "rotor_mass_kg": 140824.9806880485,
+                "nacelle_mass_kg": 164247.93702740755,
+                "tower_mass_kg": 225776.5904234878,
+                "turbine_mass_kg": 530849.5081389438
+            },
+            "tcc_usd_per_kw": 1126.2017917926185,
+            "ct_source": "actuator_disk_x1.39",
+            "ct_max_used": 0.7981735171988873
+        }
+    ],
+    "energy_floris": {
+        "aep_gross_gwh": 239.9914601045314,
+        "aep_net_gwh": 202.95418472713652,
+        "capacity_factor_net_pct": 35.10346352690198,
+        "p50_loss_waterfall": {
+            "electrical_loss": 0.025,
+            "eia923_parasitic_loss": 0.02,
+            "yaw_tracking_lag": 0.035,
+            "operational_availability": 0.045,
+            "curtailment": 0.025,
+            "aerodynamic_degradation": 0.015,
+            "total_loss_multiplier": 0.8456725278421874
+        }
+    },
+    "mass_cost_wisdem": {
+        "masses_kg": {
+            "blade_mass_kg": 23553.166581162714,
+            "hub_system_mass_kg": 70165.48094456036,
+            "rotor_mass_kg": 140824.9806880485,
+            "nacelle_mass_kg": 164247.93702740755,
+            "tower_mass_kg": 225776.59042348777,
+            "turbine_mass_kg": 530849.5081389438
+        },
+        "tcc_usd_per_kw": 1126.2017917926185,
+        "bos_usd_per_kw": 779.519981651737,
+        "capex_all_in_usd_per_kw": 2058.1795153199037,
+        "total_plant_cost_usd": 135839848.01111364,
+        "lcoe_usd_per_mwh": 57.488788104610805
+    }
+}

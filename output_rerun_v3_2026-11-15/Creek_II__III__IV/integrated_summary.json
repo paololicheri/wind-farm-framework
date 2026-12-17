@@ -1,0 +1,161 @@
+{
+    "user_inputs": {
+        "project_name_input": "Creek II, III, IV",
+        "wind_file_selected": "Creek II, III, IV .lib",
+        "site_roughness_z0": 0.1,
+        "turbine_environment": "onshore",
+        "turbine_yaml_selected": "BAR_HighSP_5.0MW_134.9.yaml",
+        "water_depth_m": 0.0,
+        "distance_to_shore_km": 0.0,
+        "site_elevation_m": 2342.0,
+        "layout_source": "USWTDB"
+    },
+    "layout": {
+        "project_name": "Creek II, III, IV",
+        "n_turbines": 11,
+        "epsg_utm": "32613",
+        "coordinates_lat_lon": [
+            [
+                41.679878,
+                -106.180473
+            ],
+            [
+                41.660233,
+                -106.187958
+            ],
+            [
+                41.662601,
+                -106.186913
+            ],
+            [
+                41.674393,
+                -106.181442
+            ],
+            [
+                41.664974,
+                -106.18576
+            ],
+            [
+                41.669777,
+                -106.183777
+            ],
+            [
+                41.672054,
+                -106.182449
+            ],
+            [
+                41.676956,
+                -106.180222
+            ],
+            [
+                41.683224,
+                -106.180847
+            ],
+            [
+                41.65781,
+                -106.188576
+            ],
+            [
+                41.667408,
+                -106.184937
+            ]
+        ],
+        "turbine_group_of_each_position": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ]
+    },
+    "turbine_specs": {
+        "rating_kw": 5000.0,
+        "rotor_diameter_m": 135.0,
+        "hub_height_m": 100.0,
+        "rated_wind_speed_m_s": 11.25,
+        "rated_rpm": 11.317684842090335,
+        "iec_class": 1,
+        "environment": "onshore",
+        "total_capacity_kw": 55000.0,
+        "reference_wind_height_m": 100.0,
+        "air_density_kg_m3": 0.9625230230407196
+    },
+    "turbine_groups": [
+        {
+            "group": 1,
+            "uswtdb_model": "Vestas V136-4.2",
+            "uswtdb_rating_kw": 4200.0,
+            "uswtdb_rotor_diameter_m": 136.0,
+            "uswtdb_hub_height_m": 84.0,
+            "n_turbines": 11,
+            "turbine_indices_T": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+            ],
+            "turbine_yaml_selected": "BAR_HighSP_5.0MW_134.9.yaml",
+            "rating_kw": 5000.0,
+            "rotor_diameter_m": 135.0,
+            "hub_height_m": 100.0,
+            "rated_wind_speed_m_s": 11.25,
+            "rated_rpm": 11.317684842090335,
+            "iec_class": 1,
+            "iec_class_source": "GASP (estremi = 3, fatica con scia = 1B)",
+            "mean_wind_speed_hub_m_s": 10.082903334017953,
+            "masses_kg": {
+                "blade_mass_kg": 22151.42080367194,
+                "hub_system_mass_kg": 66016.76576084232,
+                "rotor_mass_kg": 132471.02817185814,
+                "nacelle_mass_kg": 166914.12358756646,
+                "tower_mass_kg": 225776.5904234878,
+                "turbine_mass_kg": 525161.7421829124
+            },
+            "tcc_usd_per_kw": 778.0289755792809,
+            "ct_source": "actuator_disk_x1.39",
+            "ct_max_used": 0.6422244863509845
+        }
+    ],
+    "energy_floris": {
+        "aep_gross_gwh": 242.4606308124487,
+        "aep_net_gwh": 205.04229456137483,
+        "capacity_factor_net_pct": 42.557553873261696,
+        "p50_loss_waterfall": {
+            "electrical_loss": 0.025,
+            "eia923_parasitic_loss": 0.02,
+            "yaw_tracking_lag": 0.035,
+            "operational_availability": 0.045,
+            "curtailment": 0.025,
+            "aerodynamic_degradation": 0.015,
+            "total_loss_multiplier": 0.8456725278421874
+        }
+    },
+    "mass_cost_wisdem": {
+        "masses_kg": {
+            "blade_mass_kg": 22151.42080367194,
+            "hub_system_mass_kg": 66016.76576084232,
+            "rotor_mass_kg": 132471.02817185814,
+            "nacelle_mass_kg": 166914.12358756646,
+            "tower_mass_kg": 225776.5904234878,
+            "turbine_mass_kg": 525161.7421829124
+        },
+        "tcc_usd_per_kw": 778.0289755792809,
+        "bos_usd_per_kw": 1179.7850028838955,
+        "capex_all_in_usd_per_kw": 2114.4390967402305,
+        "total_plant_cost_usd": 116294150.32071269,
+        "lcoe_usd_per_mwh": 48.4003546296433
+    }
+}

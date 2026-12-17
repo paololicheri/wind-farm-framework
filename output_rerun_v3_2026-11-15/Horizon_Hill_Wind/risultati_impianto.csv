@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+Horizon Hill Wind;34;"33x 2023NREL_Bespoke_6MW_170; 1x IEA_Reference_3.4MW_130";201,370;992,284;839,147;47,571;32826,955;96602,566;195083,430;255755,076;299008,579;749847,085;929,871;620,594;1674,502;337194413,189;36,438

@@ -1,0 +1,32 @@
+# Classi IEC 61400-1 del sito lette dal Global Wind Atlas (layer GASP).
+# Formato: nome progetto (come inserito nel programma) ; classe estremi ; classe fatica con scia
+#   classe estremi      = layer 'IEC Class - Extreme Loads'
+#   classe fatica scia  = layer 'IEC Class - Fatigue Loads incl. Wake'
+# Valori ammessi: 1, 2, 3 (oppure I, II, III), S, T. Si usa la classe piu' severa delle due.
+# Se le classi sono vuote, il programma usa la velocita' media annua del file .lib.
+
+Anticline Wind ;3 ;2B 
+Block island ;1 ;1C 
+Creek II, III, IV ;3 ;1B 
+Crossing Trails ;3 ;2B 
+Fairbanks Wind Park ;2 ;2A 
+Golden Hills ;3 ;2B 
+Grandview I ;3 ;2B 
+hale wind ;3 ;3B 
+Horizon Hill Wind ;3 ;2B 
+Indiana Crossroads ;3 ;3A 
+Jayhawk ;3 ;2B 
+Jordan Creek ;3 ;3A 
+Maverick Wind ;3 ;2B 
+Meadow Lake VI ;3 ;3A 
+new frontier ;3 ;1B 
+Oliver IV ;3 ;1B 
+Revolution wind ;1 ;1C 
+San roman ;3 ;2C 
+Seven Cowboy ;3 ;2B 
+Skookumchuck ;3 ;1A+ 
+South fork wind farm ;T ;1C 
+Sterling phase ;3 ;2C 
+TB Flats I & II ;3 ;1C 
+Vineyard wind ;T ;1C 
+Wildhorse Mountain Wind Facility ;3 ;1A+ 

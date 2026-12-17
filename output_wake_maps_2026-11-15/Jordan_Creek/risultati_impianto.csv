@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+Jordan Creek;146;"86x 2019COE_Market_Average_2.6MW_121; 46x 2019COE_Market_Average_2.6MW_121; 14x 2017COE_Market_Average_2.3MW_113";368,800;1358,179;1148,575;35,552;14073,723;43044,462;85265,630;105505,818;181168,117;371939,566;984,780;370,468;1463,668;539800654,893;44,355

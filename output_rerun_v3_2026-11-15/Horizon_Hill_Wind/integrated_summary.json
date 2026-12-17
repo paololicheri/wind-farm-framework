@@ -1,0 +1,329 @@
+{
+    "user_inputs": {
+        "project_name_input": "Horizon Hill Wind",
+        "wind_file_selected": "Horizon Hill Wind.lib",
+        "site_roughness_z0": 0.03,
+        "turbine_environment": "onshore",
+        "turbine_yaml_selected": "2023NREL_Bespoke_6MW_170.yaml, IEA_Reference_3.4MW_130.yaml",
+        "water_depth_m": 0.0,
+        "distance_to_shore_km": 0.0,
+        "site_elevation_m": 320.0,
+        "layout_source": "USWTDB"
+    },
+    "layout": {
+        "project_name": "Horizon Hill Wind",
+        "n_turbines": 34,
+        "epsg_utm": "32614",
+        "coordinates_lat_lon": [
+            [
+                36.006481,
+                -97.62941
+            ],
+            [
+                35.979053,
+                -97.570984
+            ],
+            [
+                36.023727,
+                -97.633034
+            ],
+            [
+                35.995193,
+                -97.59726
+            ],
+            [
+                35.993805,
+                -97.571991
+            ],
+            [
+                36.008625,
+                -97.558708
+            ],
+            [
+                36.006363,
+                -97.624481
+            ],
+            [
+                36.00658,
+                -97.572701
+            ],
+            [
+                35.977497,
+                -97.65007
+            ],
+            [
+                36.020115,
+                -97.616562
+            ],
+            [
+                35.975021,
+                -97.610092
+            ],
+            [
+                35.977444,
+                -97.645966
+            ],
+            [
+                35.974903,
+                -97.61483
+            ],
+            [
+                35.97747,
+                -97.653923
+            ],
+            [
+                36.022762,
+                -97.637779
+            ],
+            [
+                36.022919,
+                -97.553017
+            ],
+            [
+                35.974564,
+                -97.628792
+            ],
+            [
+                36.022953,
+                -97.561783
+            ],
+            [
+                36.022774,
+                -97.611946
+            ],
+            [
+                35.97929,
+                -97.575645
+            ],
+            [
+                35.996185,
+                -97.602142
+            ],
+            [
+                35.98988,
+                -97.591057
+            ],
+            [
+                36.022961,
+                -97.557526
+            ],
+            [
+                35.991909,
+                -97.56086
+            ],
+            [
+                36.007122,
+                -97.543442
+            ],
+            [
+                36.010086,
+                -97.564018
+            ],
+            [
+                36.007175,
+                -97.548256
+            ],
+            [
+                36.002075,
+                -97.619804
+            ],
+            [
+                35.980194,
+                -97.579788
+            ],
+            [
+                36.002083,
+                -97.614128
+            ],
+            [
+                35.993542,
+                -97.566269
+            ],
+            [
+                35.974594,
+                -97.633064
+            ],
+            [
+                36.02253,
+                -97.606781
+            ],
+            [
+                35.980473,
+                -97.584091
+            ]
+        ],
+        "turbine_group_of_each_position": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+        ]
+    },
+    "turbine_specs": {
+        "rating_kw": 6000.0,
+        "rotor_diameter_m": 170.0,
+        "hub_height_m": 115.0,
+        "rated_wind_speed_m_s": 11.5,
+        "rated_rpm": 8.98757325695409,
+        "iec_class": 2,
+        "environment": "onshore",
+        "total_capacity_kw": 201370.0,
+        "reference_wind_height_m": 114.8529411764706,
+        "air_density_kg_m3": 1.1746715168643205
+    },
+    "turbine_groups": [
+        {
+            "group": 1,
+            "uswtdb_model": "Vestas V162-6.0",
+            "uswtdb_rating_kw": 6000.0,
+            "uswtdb_rotor_diameter_m": 162.0,
+            "uswtdb_hub_height_m": 119.0,
+            "n_turbines": 33,
+            "turbine_indices_T": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                30,
+                31,
+                32,
+                33,
+                34
+            ],
+            "turbine_yaml_selected": "2023NREL_Bespoke_6MW_170.yaml",
+            "rating_kw": 6000.0,
+            "rotor_diameter_m": 170.0,
+            "hub_height_m": 115.0,
+            "rated_wind_speed_m_s": 11.5,
+            "rated_rpm": 8.98757325695409,
+            "iec_class": 2,
+            "iec_class_source": "GASP (estremi = 3, fatica con scia = 2B)",
+            "mean_wind_speed_hub_m_s": 8.764401041807522,
+            "masses_kg": {
+                "blade_mass_kg": 33305.604351970556,
+                "hub_system_mass_kg": 97968.64353163574,
+                "rotor_mass_kg": 197885.4565875474,
+                "nacelle_mass_kg": 259498.4005661413,
+                "tower_mass_kg": 299768.6899996243,
+                "turbine_mass_kg": 757152.547153313
+            },
+            "tcc_usd_per_kw": 929.3515794883583,
+            "ct_source": "file",
+            "ct_max_used": 0.912
+        },
+        {
+            "group": 2,
+            "uswtdb_model": "Vestas V136-3.45",
+            "uswtdb_rating_kw": 3600.0,
+            "uswtdb_rotor_diameter_m": 136.0,
+            "uswtdb_hub_height_m": 105.0,
+            "n_turbines": 1,
+            "turbine_indices_T": [
+                29
+            ],
+            "turbine_yaml_selected": "IEA_Reference_3.4MW_130.yaml",
+            "rating_kw": 3370.0,
+            "rotor_diameter_m": 130.0,
+            "hub_height_m": 110.0,
+            "rated_wind_speed_m_s": 9.8127,
+            "rated_rpm": 11.752980412939964,
+            "iec_class": 2,
+            "iec_class_source": "GASP (estremi = 3, fatica con scia = 2B)",
+            "mean_wind_speed_hub_m_s": 8.665717562276186,
+            "masses_kg": {
+                "blade_mass_kg": 17031.519493280684,
+                "hub_system_mass_kg": 51521.99230367489,
+                "rotor_mass_kg": 102616.55078351694,
+                "nacelle_mass_kg": 132225.35856105483,
+                "tower_mass_kg": 273924.9268031168,
+                "turbine_mass_kg": 508766.83614768856
+            },
+            "tcc_usd_per_kw": 960.370880433345,
+            "ct_source": "file",
+            "ct_max_used": 0.814
+        }
+    ],
+    "energy_floris": {
+        "aep_gross_gwh": 992.2838151808003,
+        "aep_net_gwh": 839.1471623208372,
+        "capacity_factor_net_pct": 47.57066845083989,
+        "p50_loss_waterfall": {
+            "electrical_loss": 0.025,
+            "eia923_parasitic_loss": 0.02,
+            "yaw_tracking_lag": 0.035,
+            "operational_availability": 0.045,
+            "curtailment": 0.025,
+            "aerodynamic_degradation": 0.015,
+            "total_loss_multiplier": 0.8456725278421874
+        }
+    },
+    "mass_cost_wisdem": {
+        "masses_kg": {
+            "blade_mass_kg": 32826.95479730321,
+            "hub_system_mass_kg": 96602.56555434279,
+            "rotor_mass_kg": 195083.42994625238,
+            "nacelle_mass_kg": 255755.07580128586,
+            "tower_mass_kg": 299008.5793173741,
+            "turbine_mass_kg": 749847.0850649122
+        },
+        "tcc_usd_per_kw": 929.8706987423911,
+        "bos_usd_per_kw": 620.5938652405227,
+        "capex_all_in_usd_per_kw": 1674.501729101547,
+        "total_plant_cost_usd": 337194413.1891785,
+        "lcoe_usd_per_mwh": 36.437645540897456
+    }
+}

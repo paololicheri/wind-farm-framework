@@ -1,0 +1,2 @@
+Project;N_Turbines;Turbine_Models;Total_Power_MW;Gross_AEP_GWh;Net_AEP_GWh;Capacity_Factor_%;Blade_Mass_kg;Hub_Mass_kg;Rotor_Mass_kg;Nacelle_Mass_kg;Tower_Mass_kg;Turbine_Mass_Total_kg;Turbine_Cost_USD_kW;BOS_Cost_USD_kW;CAPEX_Total_USD_kW;Total_Plant_Cost_USD;LCOE_USD_MWh
+Creek II, III, IV;11;11x BAR_HighSP_5.0MW_134.9;55,000;242,461;205,042;42,558;22151,421;66016,766;132471,028;166914,124;225776,590;525161,742;778,029;1179,785;2114,439;116294150,321;48,400

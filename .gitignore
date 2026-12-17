@@ -1,0 +1,14 @@
+# New runs are written here
+output/
+
+# GASP IEC-class maps: too large for GitHub (about 600 MB), download them separately
+*.tif
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Office lock files
+~$*
