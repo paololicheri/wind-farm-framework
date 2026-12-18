@@ -21,6 +21,13 @@ WISDEM cost models (NREL CSM 2015, LandBOSSE, PlantFinance) → CAPEX, OPEX and 
 - Capital cost estimation for 4 U.S. offshore projects, with a detailed case study of Block
   Island Wind Farm.
 
+### Contents
+
+1. [Quick guide](#1-quick-guide)
+2. [How the program works](#2-how-the-program-works)
+3. [Inputs of the thesis simulations](#3-inputs-of-the-thesis-simulations)
+4. [Data sources](#4-data-sources)
+
 
 ## 1. Quick guide
 
